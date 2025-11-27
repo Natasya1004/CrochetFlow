@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/FragmentExample1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/FragmentExample2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/GithubRequest" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/InternalStorageExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/MediaPlayerExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/MenuExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SQliteExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SharedPreferencesExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ThreadExample1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ThreadExample2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ThreadExample3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ThreadRunnable" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ViewData" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/WorkManajerExample" vcs="Git" />
+  </component>
+</project>
